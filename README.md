@@ -19,6 +19,7 @@ I'm a data-focused specialist working with analytics, data processing, and build
 ## 📂 Featured Projects
 
 * [Анализ обеспеченности населения кинотеатрами в Республике Казахстан](https://public.tableau.com/views/2026_17784848242150/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) - интерактивный дашборд в Tableau для анализа с визуализацией
+* [Тепловая карта численности населения и кинотеатров по районам Алматы](https://public.tableau.com/views/AlmatyPopulationvsCinemaTheatersSeats2026/sheet0?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 * [Мониторинг цен на социально значимые товары (СЗПТ) в Казахстане (2022–2026)](https://public.tableau.com/views/KazakhstanFoodPriceMonitoring2022-2026/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) - end-to-end data pipeline: автоматизация сбора (scraping), очистка нестабильных excel-данных (pandas), устранение дублей и построение интерактивного дашборда в Tableau для мониторинга инфляции (подробнее [тут](https://github.com/tolendi/kazakhstan-food-prices/blob/main/README.md))
 * [Data Ingestion & Transformation](https://github.com/tolendi/TASK-1_DATA/tree/main) — processing malformed JSON, loading data into SQLite, and SQL-based data aggregation 
 * [Bike Rental Analytics Project](https://github.com/tolendi/BicycleRental/tree/main) — relational database design and analytics for a bike rental company, including bonus calculation data mart and stored procedure for staff performance evaluation
