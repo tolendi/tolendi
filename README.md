@@ -1,147 +1,74 @@
+# Привет, я Толенди 👋
+
+### AI Automation | AI Integration | Data Engineering
+
+IT-специалист с опытом в аналитике, BI и инженерии данных. Разрабатываю решения для интеграции искусственного интеллекта, автоматизации бизнес-процессов и обработки данных с использованием Python, SQL, API и LLM.
+
+## 🛠 Технологии
+
+- **AI & Automation:** LLM, RAG, Qwen3, Bionic, n8n, Telegram Bot API
+- **Backend & Integration:** Python, FastAPI, Pydantic, REST API, HTTPX
+- **Data Engineering:** SQL, PostgreSQL, SQLite, ETL/ELT, Microsoft Fabric, Pandas, NumPy
+- **Analytics & BI:** Power BI, DAX, Power Query, Tableau, Excel, Streamlit
+- **Development:** Git, GitHub, Pytest, GitHub Actions
+
+## 🚀 Проекты
+
+### AI Automation & Integration
+
+| Проект | Описание |
+|---|---|
+| [AI Support Assistant](https://github.com/tolendi/ai-support-assistant) | Автоматизация клиентской поддержки: классификация обращений, генерация ответов с помощью LLM, согласование оператором и автоматизация уведомлений. |
+| [Company Knowledge Assistant](https://github.com/tolendi/company-knowledge-assistant) | Локальный RAG-ассистент для поиска информации в документах и генерации ответов с указанием источников. В разработке. |
+
+### Data Engineering & Analytics
+
+| Проект | Описание |
+|---|---|
+| [Microsoft Fabric Urban Analytics](https://github.com/tolendi/NYC-Taxi-Air-Quality-Analysis) | ETL-пайплайн для обработки транспортных, экологических и экономических данных. Medallion Architecture. |
+| [Kazakhstan Food Price Monitoring](https://github.com/tolendi/kazakhstan-food-prices) | Автоматизированный сбор, обработка и визуализация данных о ценах на продукты питания в Казахстане. |
+| [SQL Faker Web App](https://github.com/tolendi/task_6) | Веб-приложение для генерации синтетических данных с использованием Python и хранимых процедур SQL. |
+
+**Открыт к предложениям:** AI Automation, AI Integration, Business Process Automation, Data Engineering.
+
+---
+
 # Hi, I'm Tolendi 👋
 
 ### AI Automation | AI Integration | Data Engineering
 
-I'm an IT specialist with a background in data analytics, business intelligence, and data engineering, currently expanding into **AI automation and intelligent system integration**.
-
-I build practical solutions using **Python, SQL, APIs, databases, and automation tools** — from data pipelines and analytics dashboards to LLM-powered assistants and automated workflows.
-
-My focus is on connecting technologies to solve real business problems, reduce repetitive work, and make processes more efficient.
-
-## 🚀 What I Do
-
-- **AI Automation & Integration** — LLM integration, AI-powered assistants, chatbots, and workflow automation
-- **Backend & APIs** — Python, FastAPI, REST APIs, and external service integrations
-- **Data Engineering** — ETL/ELT pipelines, data transformation, validation, and relational databases
-- **Business Intelligence** — Power BI, Tableau, Microsoft Fabric, and analytical reporting
+IT specialist with a background in data analytics, business intelligence, and data engineering. I build AI integration, business process automation, and data processing solutions using Python, SQL, APIs, and LLMs.
 
 ## 🛠 Tech Stack
 
-**AI & Automation:** n8n, local LLMs (Qwen3), LM Studio, Telegram Bot API
+- **AI & Automation:** LLM, RAG, Qwen3, Bionic, n8n, Telegram Bot API
+- **Backend & Integration:** Python, FastAPI, Pydantic, REST API, HTTPX
+- **Data Engineering:** SQL, PostgreSQL, SQLite, ETL/ELT, Microsoft Fabric, Pandas, NumPy
+- **Analytics & BI:** Power BI, DAX, Power Query, Tableau, Excel, Streamlit
+- **Development:** Git, GitHub, Pytest, GitHub Actions
 
-**Backend & Integration:** Python, FastAPI, Pydantic, REST API, HTTPX
+## 🚀 Projects
 
-**Databases & Data Engineering:** PostgreSQL, SQL, SQLite, Microsoft Fabric, ETL/ELT, Pandas, NumPy
+### AI Automation & Integration
 
-**Analytics & BI:** Power BI, DAX, Power Query, Tableau, Excel, Streamlit
+| Project | Description |
+|---|---|
+| [AI Support Assistant](https://github.com/tolendi/ai-support-assistant) | Customer support automation with ticket classification, LLM-generated responses, human-in-the-loop approval, and automated notifications. |
+| [Company Knowledge Assistant](https://github.com/tolendi/company-knowledge-assistant) | Local RAG assistant for document-based question answering with source citations. In development. |
 
-**Development & Testing:** Git, GitHub, pytest
+### Data Engineering & Analytics
 
-## 🤖 AI Automation & Integration Projects
+| Project | Description |
+|---|---|
+| [Microsoft Fabric Urban Analytics](https://github.com/tolendi/NYC-Taxi-Air-Quality-Analysis) | ETL pipeline integrating mobility, environmental, and economic data using Medallion Architecture. |
+| [Kazakhstan Food Price Monitoring](https://github.com/tolendi/kazakhstan-food-prices) | Automated collection, processing, and visualization of food price data in Kazakhstan. |
+| [SQL Faker Web App](https://github.com/tolendi/task_6) | Web application for synthetic data generation using Python and SQL stored procedures. |
 
-### AI Support Assistant — Automated Customer Support Triage
-
-**Python · FastAPI · PostgreSQL · Qwen3 · n8n · Telegram Bot API**
-
-A working portfolio MVP that automates the initial processing of customer support requests.
-
-**Key capabilities:**
-- Telegram integration for receiving customer messages
-- LLM-powered ticket classification and priority detection
-- Rule-based fallback when the local LLM is unavailable
-- REST API for ticket management and status tracking
-- PostgreSQL storage for tickets and status history
-- Scheduled n8n workflows for high-priority ticket notifications
-- Automated testing with 54 passing tests in the rule-based configuration
-
-**[Explore AI Support Assistant on GitHub](https://github.com/tolendi/ai-support-assistant)**
-
-## 📊 Data Engineering & Analytics Projects
-
-### Microsoft Fabric Urban Analytics Platform
-
-**Microsoft Fabric · Data Engineering · Lakehouse Architecture**
-
-End-to-end analytics platform integrating NYC taxi mobility, air quality, and macroeconomic data using a Bronze–Silver–Gold medallion architecture.
-
-[View Project](https://github.com/tolendi/NYC-Taxi-Air-Quality-Analysis)
-
-### Kazakhstan Food Price Monitoring (2022–2026)
-
-**Python · Pandas · Web Scraping · Tableau**
-
-End-to-end data pipeline for monitoring socially significant food prices in Kazakhstan. Includes automated data collection, cleaning inconsistent Excel datasets, duplicate handling, and interactive inflation monitoring.
-
-[View Repository](https://github.com/tolendi/kazakhstan-food-prices/blob/main/README.md) | [Interactive Dashboard](https://public.tableau.com/views/KazakhstanFoodPriceMonitoring2022-2026/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-### Data Ingestion & Transformation
-
-**Python · SQLite · SQL**
-
-Processing malformed JSON, loading structured data into SQLite, and performing SQL-based aggregations.
-
-[View Project](https://github.com/tolendi/TASK-1_DATA/tree/main)
-
-### Bike Rental Analytics Project
-
-**SQL · Relational Database Design · Stored Procedures**
-
-Database design and analytics for a bicycle rental business, including a bonus calculation data mart and stored procedures for evaluating employee performance.
-
-[View Project](https://github.com/tolendi/BicycleRental/tree/main)
-
-### Data Cleaning & Analytics Dashboard
-
-**Python · Pandas · Streamlit**
-
-End-to-end data processing pipeline involving dataset cleaning, entity consistency checks, analytical aggregations, and an interactive dashboard.
-
-[View Project](https://github.com/tolendi/task_4_data/tree/main)
-
-### Data Generation & Analytics System
-
-**Python · Google Sheets · Streamlit · SQL**
-
-Synthetic data generation, analytics dashboard, anomaly detection, and automated PDF reporting.
-
-[View Project](https://github.com/tolendi/task_5/tree/main)
-
-### SQL Faker Web App
-
-**SQL · Python · Stored Procedures**
-
-Web application for generating deterministic synthetic user data with SQL stored procedures and multi-locale support.
-
-[View Project](https://github.com/tolendi/task_6/tree/main)
-
-## 📈 Data Visualization & Research
-
-### Cinema Accessibility in Kazakhstan
-
-Interactive Tableau dashboard analyzing cinema availability and accessibility across Kazakhstan.
-
-[View Dashboard](https://public.tableau.com/views/2026_17784848242150/sheet0?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-### Almaty Population & Cinema Infrastructure
-
-Geospatial visualization comparing population distribution and cinema seating capacity across districts of Almaty.
-
-[View Dashboard](https://public.tableau.com/views/AlmatyPopulationvsCinemaTheatersSeats2026/sheet0?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-
-### Kazakh Films — Research Project
-
-Excel-based research and analysis of Kazakhstan's film industry, including local cinema trends, storytelling patterns, and contemporary and arthouse films.
-
-[Read Project](https://teletype.in/@tolendi-kaken/kaz_films_pet_project)
-
-## 🎯 Current Focus
-
-I'm currently developing my skills in:
-
-- AI agents and LLM-powered applications
-- AI workflow automation with n8n
-- API integrations and backend development
-- Retrieval-Augmented Generation (RAG)
-- Reliable AI systems with human-in-the-loop workflows
-
-**Open to opportunities in:** AI Automation, AI Integration, Business Process Automation, Junior Backend Development, and Data Engineering.
-
-## 📫 Let's Connect
-
-- **Email:** [tolendi.kaken@gmail.com](mailto:tolendi.kaken@gmail.com)
-- **LinkedIn:** [t-kaken](https://www.linkedin.com/in/t-kaken/)
-- **GitHub:** [github.com/tolendi](https://github.com/tolendi)
+**Open to opportunities:** AI Automation, AI Integration, Business Process Automation, Data Engineering.
 
 ---
 
-*Building practical solutions at the intersection of AI, automation, and data.*
+## 📫 Контакты | Contacts
+
+- **Email:** [tolendi.kaken@gmail.com](mailto:tolendi.kaken@gmail.com)
+- **LinkedIn:** [t-kaken](https://www.linkedin.com/in/t-kaken/)
